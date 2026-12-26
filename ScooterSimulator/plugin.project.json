@@ -1,0 +1,9 @@
+{
+  "name": "ScooterSimulatorMapGenerator",
+  "tree": {
+    "$className": "DataModel",
+    "GenerateCityPlugin": {
+      "$path": "StudioPlugin/GenerateCity.plugin.lua"
+    }
+  }
+}

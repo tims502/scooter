@@ -1,0 +1,83 @@
+{
+  "name": "ScooterSimulator",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Ambient": [
+          0.28,
+          0.32,
+          0.38
+        ],
+        "Brightness": 3,
+        "ClockTime": 15,
+        "EnvironmentDiffuseScale": 0.55,
+        "EnvironmentSpecularScale": 0.45,
+        "FogColor": [
+          0.72,
+          0.82,
+          0.91
+        ],
+        "FogEnd": 18000,
+        "GlobalShadows": true,
+        "Outlines": false,
+        "OutdoorAmbient": [
+          0.43,
+          0.48,
+          0.54
+        ],
+        "Technology": "Future"
+      },
+      "Atmosphere": {
+        "$className": "Atmosphere",
+        "$properties": {
+          "Color": [
+            0.78,
+            0.86,
+            0.94
+          ],
+          "Decay": [
+            0.46,
+            0.52,
+            0.61
+          ],
+          "Density": 0.18,
+          "Glare": 0.1,
+          "Haze": 0.55,
+          "Offset": 0.1
+        }
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
